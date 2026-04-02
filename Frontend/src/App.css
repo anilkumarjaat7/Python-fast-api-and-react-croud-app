@@ -1,0 +1,123 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #f4f7ff 0%, #eafaf4 100%);
+}
+
+.app-card {
+  width: 100%;
+  max-width: 760px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+  padding: 24px;
+}
+
+.app-title {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #102a43;
+}
+
+.user-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.form-title {
+  margin: 0;
+  color: #334e68;
+}
+
+.form-input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.user-list {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 16px;
+}
+
+.list-title {
+  margin: 0 0 12px;
+  color: #334e68;
+}
+
+.empty-state {
+  margin: 0;
+  color: #64748b;
+}
+
+.user-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.user-text {
+  margin: 0;
+  color: #1e293b;
+}
+
+.user-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #0f766e;
+}
+
+.btn-secondary {
+  background: #2563eb;
+}
+
+.btn-danger {
+  background: #dc2626;
+}
+
+@media (max-width: 680px) {
+  .app-card {
+    padding: 16px;
+  }
+
+  .user-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .user-actions {
+    width: 100%;
+  }
+
+  .btn {
+    flex: 1;
+  }
+}
